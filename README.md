@@ -61,4 +61,4 @@ Automatic redirection after results.
 Input is validated to prevent invalid entries.
 
 ##  Author
-Made with ❤️ by Elija Čermelj.
+Elija Čermelj.
